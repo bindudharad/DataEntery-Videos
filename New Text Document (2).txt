@@ -1,0 +1,990 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Programs\DataEntry> python main.py run
+21:56:58 | INFO    | No VLM endpoint configured - using rule-based vision fallback
+21:56:58 | INFO    | hotkey manager started (ESC=pause, Ctrl+S=stop, Ctrl+Shift+R=resume, Ctrl+Shift+Q=quit)
+21:56:58 | INFO    | mpf: seeded 114 aliases
+21:56:58 | INFO    | plugin registered: mpf
+21:56:58 | DEBUG   | plugin 'mpf' already registered
+21:56:58 | INFO    | loaded 1 plugin file(s) from plugins
+ATTACH MODE: click the MPF application window to attach ...
+21:56:58 | INFO    | ATTACH MODE: click the MPF application window to attach
+21:56:58 | INFO    |   (click anywhere inside the MPF window's client area)
+21:56:58 | DEBUG   | mouse click listener active
+21:57:02 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:03 | DEBUG   | uia descendants(133278) -> 250 nodes
+21:57:03 | DEBUG   | uia descendants(263360) -> 0 nodes
+21:57:03 | INFO    | flat UIA walk found 0 editable controls; trying recursive traversal
+21:57:03 | DEBUG   | uia walk_descendants(263360) -> 1 nodes
+21:57:05 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:06 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:08 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:08 | INFO    | UIA diagnostics written to debug\uia (260 controls, 41 editable)
+--------------------------------------------------
+ATTACHED
+  Process:     MPFDesktop.exe
+  PID:         33420
+  HWND:        263900
+  Class:       Chrome_WidgetWin_1
+  Title:       MPF (Download and Upload Form)
+  Client Size: 1920x991 at (0, 29)
+21:57:10 | DEBUG   | uia descendants(263900) -> 260 nodes
+  UIA Root:    yes
+  Controls:    260
+  Editable:    41
+  Buttons:     11
+  ComboBoxes:  31
+  TextBoxes:   10
+  ScrollBars:  0
+--------------------------------------------------
+21:57:13 | INFO    | sandbox attaching: handle=%s pid=%s class=%s
+21:57:13 | INFO    | sandbox attached to pid=33420 hwnd=263900 class=Chrome_WidgetWin_1 exe=MPFDesktop.exe
+21:57:13 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:13 | INFO    | sandbox attached to hwnd=263900 pid=33420
+21:57:13 | INFO    | attached to desktop window 'MPF (Download and Upload Form)'
+attached: {'name': 'desktop', 'title': 'MPF (Download and Upload Form)', 'url': None, 'handle': 263900, 'process_id': 33420, 'executable': 'MPFDesktop.exe', 'exe_path': 'C:\\Program Files\\MPF Desktop\\MPFDesktop.exe', 'class_name': 'Chrome_WidgetWin_1', 'thread_id': 22736}
+waiting for you to click the first editable field in the form's RIGHT panel ...
+21:57:13 | DEBUG   | mouse click listener active
+21:57:13 | INFO    | waiting for you to click the first editable field in 'MPF (Download and Upload Form)'
+21:57:13 | INFO    | click a text/date/dropdown field in the RIGHT form panel to anchor the form
+21:57:13 | INFO    | Anchor accepted: App No (Edit) | Root: 263900 | Rect: BBox(972,325,257x26)
+21:57:13 | INFO    | start control anchored: 'App No' (Edit) at (1100, 338)
+21:57:13 | INFO    | detected focus in target window while waiting for click
+21:57:14 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:15 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:15 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:16 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:17 | DEBUG   | scroll containers(263900) -> 3 found
+21:57:17 | INFO    | uia map built: 78 left labels, 40 right fields, 3 scroll containers, upload=True
+21:57:17 | INFO    | field map saved to debug\mpf\field_map.json
+21:57:17 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:18 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:19 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:19 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:20 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:21 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:21 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:22 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:22 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:23 | INFO    | UIA diagnostics written to debug\mpf\uia (260 controls, 41 editable)
+21:57:23 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:24 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:25 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:26 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:27 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:27 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+21:57:27 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+INFO: Could not find files for the given pattern(s).
+C:\Users\Bindudhara D\AppData\Local\Programs\Python\Python310\lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:711: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+21:57:29 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:30 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:31 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:32 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:33 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:33] ppocr DEBUG: Namespace(help='==SUPPRESS==', use_gpu=False, use_xpu=False, use_npu=False, use_mlu=False, ir_optim=True, use_tensorrt=False, min_subgraph_size=15, precision='fp32', gpu_mem=500, gpu_id=0, image_dir=None, page_num=0, det_algorithm='DB', det_model_dir='C:\\Users\\Bindudhara D/.paddleocr/whl\\det\\en\\en_PP-OCRv3_det_infer', det_limit_side_len=960, det_limit_type='max', det_box_type='quad', det_db_thresh=0.3, det_db_box_thresh=0.6, det_db_unclip_ratio=1.5, max_batch_size=10, use_dilation=False, det_db_score_mode='fast', det_east_score_thresh=0.8, det_east_cover_thresh=0.1, det_east_nms_thresh=0.2, det_sast_score_thresh=0.5, det_sast_nms_thresh=0.2, det_pse_thresh=0, det_pse_box_thresh=0.85, det_pse_min_area=16, det_pse_scale=1, scales=[8, 16, 32], alpha=1.0, beta=1.0, fourier_degree=5, rec_algorithm='SVTR_LCNet', rec_model_dir='C:\\Users\\Bindudhara D/.paddleocr/whl\\rec\\en\\en_PP-OCRv4_rec_infer', rec_image_inverse=True, rec_image_shape='3, 48, 320', rec_batch_num=6, max_text_length=25, rec_char_dict_path='C:\\Users\\Bindudhara D\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\paddleocr\\ppocr\\utils\\en_dict.txt', use_space_char=True, vis_font_path='./doc/fonts/simfang.ttf', drop_score=0.5, e2e_algorithm='PGNet', e2e_model_dir=None, e2e_limit_side_len=768, e2e_limit_type='max', e2e_pgnet_score_thresh=0.5, e2e_char_dict_path='./ppocr/utils/ic15_dict.txt', e2e_pgnet_valid_set='totaltext', e2e_pgnet_mode='fast', use_angle_cls=False, cls_model_dir='C:\\Users\\Bindudhara D/.paddleocr/whl\\cls\\ch_ppocr_mobile_v2.0_cls_infer', cls_image_shape='3, 48, 192', label_list=['0', '180'], cls_batch_num=6, cls_thresh=0.9, enable_mkldnn=False, cpu_threads=10, use_pdserving=False, warmup=False, sr_model_dir=None, sr_image_shape='3, 32, 128', sr_batch_num=1, draw_img_save_dir='./inference_results', save_crop_res=False, crop_res_save_dir='./output', use_mp=False, total_process_num=1, process_id=0, benchmark=False, save_log_path='./log_output/', show_log=True, use_onnx=False, return_word_box=False, output='./output', table_max_len=488, table_algorithm='TableAttn', table_model_dir=None, merge_no_span_structure=True, table_char_dict_path=None, formula_algorithm='LaTeXOCR', formula_model_dir=None, formula_char_dict_path=None, formula_batch_num=1, layout_model_dir=None, layout_dict_path=None, layout_score_threshold=0.5, layout_nms_threshold=0.5, kie_algorithm='LayoutXLM', ser_model_dir=None, re_model_dir=None, use_visual_backbone=True, ser_dict_path='../train_data/XFUND/class_list_xfun.txt', ocr_order_method=None, mode='structure', image_orientation=False, layout=True, table=True, formula=False, ocr=True, recovery=False, recovery_to_markdown=False, use_pdf2docx_api=False, invert=False, binarize=False, alphacolor=(255, 255, 255), lang='en', det=True, rec=True, type='ocr', savefile=False, ocr_version='PP-OCRv4', structure_version='PP-StructureV2', engine='onnxruntime')
+21:57:34 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:35 | DEBUG   | paddleocr engine ready (lang=en)
+21:57:36 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:36] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:57:36] ppocr DEBUG: dt_boxes num : 66, elapsed : 0.46278905868530273
+21:57:37 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:38 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:39] ppocr DEBUG: rec_res num  : 66, elapsed : 2.5501708984375
+21:57:39 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:39] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:57:40] ppocr DEBUG: dt_boxes num : 36, elapsed : 0.3078317642211914
+21:57:41 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:41] ppocr DEBUG: rec_res num  : 36, elapsed : 1.6501226425170898
+21:57:42 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:43 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:43 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+21:57:43 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:44 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:45 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:45 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+21:57:45 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:46] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:57:46] ppocr DEBUG: dt_boxes num : 66, elapsed : 0.1499178409576416
+21:57:47 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:48 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:48] ppocr DEBUG: rec_res num  : 66, elapsed : 2.0861282348632812
+[2026/08/12 21:57:49] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:57:49] ppocr DEBUG: dt_boxes num : 36, elapsed : 0.12089729309082031
+21:57:49 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:50] ppocr DEBUG: rec_res num  : 36, elapsed : 1.4243144989013672
+21:57:51 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:51] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:57:51] ppocr DEBUG: dt_boxes num : 36, elapsed : 0.11800861358642578
+21:57:52 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:57:52] ppocr DEBUG: rec_res num  : 36, elapsed : 1.528656244277954
+21:57:52 | INFO    | mapped 21 source fields (coverage=46%)
+21:57:52 | WARNING | MAPPING_RECOVERY: record 1: source coverage below 95%
+21:57:52 | INFO    | mapped 21 source fields (coverage=46%)
+21:57:53 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:54 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:54 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+21:57:54 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:55 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:56 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:56 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+21:57:56 | INFO    | mapped 21 source fields (coverage=46%)
+21:57:56 | INFO    | mapping recovery attempt 1: source coverage 46%
+21:57:56 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:57 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:57 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:57 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+21:57:58 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:57:59 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:57:59 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+21:57:59 | INFO    | mapped 21 source fields (coverage=46%)
+21:57:59 | INFO    | mapping recovery attempt 2: source coverage 46%
+21:57:59 | DEBUG   | record 1: 25 source label(s) unmapped: ['Date Of Birth', 'Physical Status', 'Body Type', 'Father Status', 'Father Name', 'Mother Status', 'Mother Name', 'Sister', 'Brother', 'Children Boy', 'Children Girl', 'ECI Code', 'Emp Status', 'Annual Income', 'ecord', 'Application No.', 'Member Basic Information', 'Religious and Astro Information', 'Physical and Habits Information', 'Blood Group', 'Complexion', 'Family Information', 'Education and Career Information', 'Education', 'Upload completed — left side refreshed with a new random record; form reset']
+21:57:59 | DEBUG   | no value for combobox 'Gender' - skipping dropdown action
+21:57:59 | DEBUG   | no value for combobox 'House Type' - skipping dropdown action
+21:57:59 | WARNING | skipping low-confidence mapping '1st Pada' -> 'Pada' (70% < 85%)
+21:57:59 | DEBUG   | plan created: 61 actions
+21:57:59 | INFO    | screenshot[before-fill] debug\mpf\screenshots\0001-87199820-before-fill.png
+21:57:59 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:00 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:01 | INFO    | action click: focus 'App No' (ok) in 1984ms | retries=0
+21:58:01 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:01 | INFO    | verify uia-applicationNumber [clear] expected=None observed=None -> NOT_APPLICABLE (attempt 0)
+21:58:01 | DEBUG   | verify uia-applicationNumber NOT_APPLICABLE expected=None observed=None geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+21:58:01 | INFO    | action clear: clear existing value (ok) in 214ms | retries=0
+21:58:02 | DEBUG   | mss grab failed (1): re-initialising grabber: gdi32.GetDIBits() failed.
+[2026/08/12 21:58:02] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:02] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.3859291076660156
+[2026/08/12 21:58:02] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:58:02] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:02] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.027132749557495117
+[2026/08/12 21:58:02] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:58:03 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:03 | INFO    | verify uia-applicationNumber [type] expected='87199820' observed='87199820' -> MATCH (attempt 0)
+21:58:03 | INFO    | action type: fill 'App No' = '87199820' (ok) in 1782ms | retries=0
+21:58:03 | INFO    | action verify: verify 'App No' (uia matched ('87199820')) in 194ms | retries=0
+21:58:04 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:05 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:05 | INFO    | action click: focus 'MBI Code' (ok) in 1916ms | retries=0
+21:58:06 | INFO    | verify uia-mbiCode [clear] expected=None observed=None -> NOT_APPLICABLE (attempt 0)
+21:58:06 | DEBUG   | verify uia-mbiCode NOT_APPLICABLE expected=None observed=None geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+21:58:06 | INFO    | action clear: clear existing value (ok) in 211ms | retries=0
+21:58:06 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:06] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:06] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.026195049285888672
+[2026/08/12 21:58:06] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:58:06] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:06] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.05879855155944824
+[2026/08/12 21:58:06] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:58:07 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:07 | INFO    | verify uia-mbiCode [type] expected='MBI4560149177' observed='MBI4560149177' -> MATCH (attempt 0)
+21:58:07 | INFO    | action type: fill 'MBI Code' = 'MBI4560149177' (ok) in 1420ms | retries=0
+21:58:07 | INFO    | action verify: verify 'MBI Code' (uia matched ('MBI4560149177')) in 221ms | retries=0
+21:58:08 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:09 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:09 | INFO    | action click: focus 'Full Name' (ok) in 2018ms | retries=0
+21:58:09 | INFO    | verify uia-fullName [clear] expected=None observed=None -> NOT_APPLICABLE (attempt 0)
+21:58:09 | DEBUG   | verify uia-fullName NOT_APPLICABLE expected=None observed=None geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+21:58:09 | INFO    | action clear: clear existing value (ok) in 204ms | retries=0
+[2026/08/12 21:58:10] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:10] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.022104740142822266
+[2026/08/12 21:58:10] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:58:10 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:10] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:10] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.09411358833312988
+[2026/08/12 21:58:10] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:58:11 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:11 | INFO    | verify uia-fullName [type] expected='RAJESH KUMAR' observed='RAJESH KUMAR' -> MATCH (attempt 0)
+21:58:11 | INFO    | action type: fill 'Full Name' = 'RAJESH KUMAR' (ok) in 1449ms | retries=0
+21:58:11 | INFO    | action verify: verify 'Full Name' (uia matched ('RAJESH KUMAR')) in 188ms | retries=0
+21:58:12 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:13 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:13 | INFO    | action click: open 'Marital Status' dropdown (ok) in 1952ms | retries=0
+[2026/08/12 21:58:13] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:13] ppocr DEBUG: dt_boxes num : 3, elapsed : 0.027139663696289062
+[2026/08/12 21:58:13] ppocr DEBUG: rec_res num  : 3, elapsed : 0.1567397117614746
+21:58:14 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:14 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:58:14 | INFO    | [SELECT] field=uia-maritalStatus option='Never Married' option_clicked=YES panel_closed=NO
+21:58:15 | INFO    | verify uia-maritalStatus [select] expected='Never Married' observed='Never Married' -> MATCH (attempt 0)
+21:58:15 | INFO    | [SELECT] field=uia-maritalStatus option='Never Married' value_committed=YES verification=PASS next_field_allowed=YES
+21:58:15 | INFO    | action select: select 'Never Married' in 'Marital Status' (UIA direct; selection panel still open) in 1552ms | retries=0
+21:58:15 | INFO    | action verify: verify 'Marital Status' (uia matched ('Never Married')) in 210ms | retries=0
+21:58:15 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:16 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:16 | INFO    | action click: open 'State' dropdown (ok) in 1735ms | retries=0
+[2026/08/12 21:58:17] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+21:58:17 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:17] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.1065375804901123
+[2026/08/12 21:58:17] ppocr DEBUG: rec_res num  : 2, elapsed : 0.16536808013916016
+21:58:18 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:18 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:58:18 | INFO    | [SELECT] field=uia-state option='Tamil Nadu' option_clicked=YES panel_closed=NO
+21:58:18 | INFO    | verify uia-state [select] expected='Tamil Nadu' observed='Tamil Nadu' -> MATCH (attempt 0)
+21:58:18 | INFO    | [SELECT] field=uia-state option='Tamil Nadu' value_committed=YES verification=PASS next_field_allowed=YES
+21:58:18 | INFO    | action select: select 'Tamil Nadu' in 'State' (UIA direct; selection panel still open) in 1632ms | retries=0
+21:58:18 | INFO    | action verify: verify 'State' (uia matched ('Tamil Nadu')) in 198ms | retries=0
+21:58:19 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:20 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:20 | INFO    | action click: open 'District' dropdown (ok) in 1809ms | retries=0
+[2026/08/12 21:58:20] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:20] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.021591663360595703
+[2026/08/12 21:58:21] ppocr DEBUG: rec_res num  : 1, elapsed : 0.14079523086547852
+21:58:21 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:21 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:58:21 | INFO    | [SELECT] field=uia-district option='Bengaluru Rural' option_clicked=YES panel_closed=NO
+21:58:22 | INFO    | verify uia-district [select] expected='Bengaluru Rural' observed='Bengaluru Rural' -> MATCH (attempt 0)
+21:58:22 | INFO    | [SELECT] field=uia-district option='Bengaluru Rural' value_committed=YES verification=PASS next_field_allowed=YES
+21:58:22 | INFO    | action select: select 'Bengaluru Rural' in 'District' (UIA direct; selection panel still open) in 1612ms | retries=0
+21:58:22 | INFO    | action verify: verify 'District' (uia matched ('Bengaluru Rural')) in 196ms | retries=0
+21:58:22 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:23 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:24 | INFO    | action click: open 'Taluk' dropdown (ok) in 1852ms | retries=0
+[2026/08/12 21:58:24] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:24] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.01758599281311035
+21:58:24 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:24] ppocr DEBUG: rec_res num  : 1, elapsed : 0.04325675964355469
+21:58:25 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:58:25 | INFO    | [SELECT] field=uia-taluk option='Mylapore' option_clicked=YES panel_closed=NO
+21:58:25 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:25 | INFO    | verify uia-taluk [select] expected='Mylapore' observed='Mylapore' -> MATCH (attempt 0)
+21:58:25 | INFO    | [SELECT] field=uia-taluk option='Mylapore' value_committed=YES verification=PASS next_field_allowed=YES
+21:58:25 | INFO    | action select: select 'Mylapore' in 'Taluk' (UIA direct; selection panel still open) in 1464ms | retries=0
+21:58:25 | INFO    | action verify: verify 'Taluk' (uia matched ('Mylapore')) in 191ms | retries=0
+21:58:26 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:27 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:27 | INFO    | action click: focus 'Pincode' (ok) in 2071ms | retries=0
+21:58:28 | INFO    | verify uia-pincode [clear] expected=None observed=None -> NOT_APPLICABLE (attempt 0)
+21:58:28 | DEBUG   | verify uia-pincode NOT_APPLICABLE expected=None observed=None geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+21:58:28 | INFO    | action clear: clear existing value (ok) in 210ms | retries=0
+[2026/08/12 21:58:28] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:28] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.017605066299438477
+[2026/08/12 21:58:28] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:58:28 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:29] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:29] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.03667163848876953
+[2026/08/12 21:58:29] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:58:29 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:29 | INFO    | verify uia-pincode [type] expected='282009' observed='282009' -> MATCH (attempt 0)
+21:58:29 | INFO    | action type: fill 'Pincode' = '282009' (ok) in 1538ms | retries=0
+21:58:29 | INFO    | action verify: verify 'Pincode' (uia matched ('282009')) in 218ms | retries=0
+21:58:30 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:31 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:31 | INFO    | action click: focus 'RAI Code' (ok) in 1881ms | retries=0
+21:58:32 | INFO    | verify uia-raiCode [clear] expected=None observed=None -> NOT_APPLICABLE (attempt 0)
+21:58:32 | DEBUG   | verify uia-raiCode NOT_APPLICABLE expected=None observed=None geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+21:58:32 | INFO    | action clear: clear existing value (ok) in 193ms | retries=0
+[2026/08/12 21:58:32] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:32] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.03771829605102539
+[2026/08/12 21:58:32] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:58:32] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+21:58:32 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:32] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.05326581001281738
+[2026/08/12 21:58:32] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:58:33 | INFO    | verify uia-raiCode [type] expected='RAI6464996825' observed='RAI6464996825' -> MATCH (attempt 0)
+21:58:33 | INFO    | action type: fill 'RAI Code' = 'RAI6464996825' (ok) in 1418ms | retries=0
+21:58:33 | INFO    | action verify: verify 'RAI Code' (uia matched ('RAI6464996825')) in 208ms | retries=0
+21:58:33 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:34 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:35 | INFO    | action click: open 'Mother Tongue' dropdown (ok) in 1982ms | retries=0
+21:58:35 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:35] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:35] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.08540177345275879
+[2026/08/12 21:58:36] ppocr DEBUG: rec_res num  : 1, elapsed : 0.08289289474487305
+21:58:36 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:37 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:58:37 | INFO    | [SELECT] field=uia-motherTongue option='Malayalam' option_clicked=YES panel_closed=NO
+21:58:37 | INFO    | verify uia-motherTongue [select] expected='Malayalam' observed='Malayalam' -> MATCH (attempt 0)
+21:58:37 | INFO    | [SELECT] field=uia-motherTongue option='Malayalam' value_committed=YES verification=PASS next_field_allowed=YES
+21:58:37 | INFO    | action select: select 'Malayalam' in 'Mother Tongue' (UIA direct; selection panel still open) in 1605ms | retries=0
+21:58:37 | INFO    | action verify: verify 'Mother Tongue' (uia matched ('Malayalam')) in 199ms | retries=0
+21:58:37 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:38 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:39 | INFO    | action click: open 'Religion' dropdown (ok) in 1891ms | retries=0
+[2026/08/12 21:58:39] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:39] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.019102096557617188
+[2026/08/12 21:58:39] ppocr DEBUG: rec_res num  : 2, elapsed : 0.05651712417602539
+21:58:39 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:40 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:58:40 | INFO    | [SELECT] field=uia-religion option='Hindu' option_clicked=YES panel_closed=NO
+21:58:40 | INFO    | verify uia-religion [select] expected='Hindu' observed='Hindu' -> MATCH (attempt 0)
+21:58:40 | INFO    | [SELECT] field=uia-religion option='Hindu' value_committed=YES verification=PASS next_field_allowed=YES
+21:58:40 | INFO    | action select: select 'Hindu' in 'Religion' (UIA direct; selection panel still open) in 1474ms | retries=0
+21:58:40 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:41 | INFO    | action verify: verify 'Religion' (uia matched ('Hindu')) in 197ms | retries=0
+21:58:41 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:42 | INFO    | action click: open 'Caste' dropdown (ok) in 1850ms | retries=0
+21:58:42 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:43] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:43] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.02714681625366211
+[2026/08/12 21:58:43] ppocr DEBUG: rec_res num  : 2, elapsed : 0.08118414878845215
+21:58:43 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:44 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:58:44 | INFO    | [SELECT] field=uia-caste option='Yadav' option_clicked=YES panel_closed=NO
+21:58:44 | INFO    | verify uia-caste [select] expected='Yadav' observed='Yadav' -> MATCH (attempt 0)
+21:58:44 | INFO    | [SELECT] field=uia-caste option='Yadav' value_committed=YES verification=PASS next_field_allowed=YES
+21:58:44 | INFO    | action select: select 'Yadav' in 'Caste' (UIA direct; selection panel still open) in 1497ms | retries=0
+21:58:44 | INFO    | action verify: verify 'Caste' (uia matched ('Yadav')) in 195ms | retries=0
+21:58:44 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:46 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:46 | INFO    | action click: open 'Sub Caste' dropdown (ok) in 2057ms | retries=0
+[2026/08/12 21:58:46] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:46] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.020101308822631836
+[2026/08/12 21:58:46] ppocr DEBUG: rec_res num  : 2, elapsed : 0.06911540031433105
+21:58:47 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:47 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:58:47 | INFO    | [SELECT] field=uia-subCaste option='Telugu' option_clicked=YES panel_closed=NO
+21:58:48 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:48 | INFO    | verify uia-subCaste [select] expected='Telugu' observed='Telugu' -> MATCH (attempt 0)
+21:58:48 | INFO    | [SELECT] field=uia-subCaste option='Telugu' value_committed=YES verification=PASS next_field_allowed=YES
+21:58:48 | INFO    | action select: select 'Telugu' in 'Sub Caste' (UIA direct; selection panel still open) in 1541ms | retries=0
+21:58:48 | INFO    | action verify: verify 'Sub Caste' (uia matched ('Telugu')) in 183ms | retries=0
+21:58:49 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:50 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:50 | INFO    | action click: open 'Nakshatra' dropdown (ok) in 1851ms | retries=0
+[2026/08/12 21:58:50] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:50] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.1361854076385498
+[2026/08/12 21:58:50] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:58:50] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:50] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.018596410751342773
+[2026/08/12 21:58:50] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:58:51 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:51 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:58:51 | INFO    | [SELECT] field=uia-nakshatra option='Ashlesha / Ayilyam' option_clicked=YES panel_closed=NO
+21:58:52 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:52] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:52] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.03592348098754883
+[2026/08/12 21:58:52] ppocr DEBUG: rec_res num  : 1, elapsed : 0.15633583068847656
+21:58:52 | INFO    | verify uia-nakshatra [select] expected='Ashlesha / Ayilyam' observed='Ashlesha / Ayilyam' -> MATCH (attempt 0)
+21:58:52 | INFO    | [SELECT] field=uia-nakshatra option='Ashlesha / Ayilyam' value_committed=YES verification=PASS next_field_allowed=YES
+21:58:52 | INFO    | action select: select 'Ashlesha / Ayilyam' in 'Nakshatra' (UIA direct; selection panel still open) in 2306ms | retries=0
+[2026/08/12 21:58:52] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:52] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.0260775089263916
+[2026/08/12 21:58:52] ppocr DEBUG: rec_res num  : 1, elapsed : 0.051337242126464844
+21:58:52 | INFO    | action verify: verify 'Nakshatra' (target read-back matched ('Ashlesha / Ayilyam')) in 487ms | retries=0
+21:58:53 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:54 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:54 | INFO    | action click: open 'Rashi' dropdown (ok) in 1887ms | retries=0
+[2026/08/12 21:58:55] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+21:58:55 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:58:55] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.08645939826965332
+[2026/08/12 21:58:55] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:58:55] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:58:55] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.024135112762451172
+[2026/08/12 21:58:55] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:58:55 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:58:56 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:56 | DEBUG   | uia direct select failed value='Kataka / Cancer' (no matching item/pattern)
+21:58:56 | DEBUG   | select_option uia-rashi value='Kataka / Cancer' options=0 (typed branch, bbox=BBox(972,848,257x26))
+21:58:57 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:58 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:58:59 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:00 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:01 | INFO    | [SELECT] field=uia-rashi option='Kataka / Cancer' option_clicked=YES panel_closed=UNKNOWN
+21:59:01 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:01] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:01] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.03467965126037598
+[2026/08/12 21:59:01] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:02] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:02] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.031720638275146484
+[2026/08/12 21:59:02] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:02 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:02 | INFO    | verify uia-rashi [select] expected='Kataka / Cancer' observed='-- Select --' -> MISMATCH (attempt 0)
+21:59:02 | DEBUG   | verify uia-rashi MISMATCH expected='Kataka / Cancer' observed='-- Select --' geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+21:59:02 | INFO    | recovery: retry action on field 'uia-rashi' (failure 1, verification MISMATCH)
+21:59:02 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:03 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:04 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:05 | DEBUG   | uia descendants(263900) -> 260 nodes
+21:59:05 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+21:59:05 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:05] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:06] ppocr DEBUG: dt_boxes num : 82, elapsed : 0.19084763526916504
+21:59:06 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:07 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:08] ppocr DEBUG: rec_res num  : 82, elapsed : 2.6492762565612793
+21:59:08 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:09] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:09] ppocr DEBUG: dt_boxes num : 45, elapsed : 0.3110976219177246
+21:59:10 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:11] ppocr DEBUG: rec_res num  : 45, elapsed : 1.8217947483062744
+21:59:11 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:12 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+21:59:12 | INFO    | [SELECT] field=uia-rashi option='Kataka / Cancer' option_clicked=YES panel_closed=NO
+21:59:12 | INFO    | verify uia-rashi [select] expected='Kataka / Cancer' observed='Kataka / Cancer' -> MATCH (attempt 1)
+21:59:12 | INFO    | [SELECT] field=uia-rashi option='Kataka / Cancer' value_committed=YES verification=PASS next_field_allowed=YES
+21:59:12 | INFO    | action select: select 'Kataka / Cancer' in 'Rashi' (UIA direct; selection panel still open) in 17363ms | retries=0
+21:59:12 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:12] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:12] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.10794615745544434
+[2026/08/12 21:59:12] ppocr DEBUG: rec_res num  : 1, elapsed : 0.21397113800048828
+[2026/08/12 21:59:13] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:13] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.0326075553894043
+[2026/08/12 21:59:13] ppocr DEBUG: rec_res num  : 1, elapsed : 0.07498025894165039
+21:59:13 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:13 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:13 | INFO    | action verify FAILED: verify 'Rashi' (uia read placeholder ('-- Select --') | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 chars) in 1349ms | retries=0
+21:59:13 | WARNING | action failed: verify (verify 'Rashi'): uia read placeholder ('-- Select --') | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 chars
+21:59:14 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:15 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:15 | INFO    | action click: focus 'PHI Code' (ok) in 1939ms | retries=0
+21:59:15 | INFO    | verify uia-phiCode [clear] expected=None observed=None -> NOT_APPLICABLE (attempt 0)
+21:59:15 | DEBUG   | verify uia-phiCode NOT_APPLICABLE expected=None observed=None geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+21:59:15 | INFO    | action clear: clear existing value (ok) in 181ms | retries=0
+[2026/08/12 21:59:15] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:15] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.028188705444335938
+[2026/08/12 21:59:15] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:16] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:16] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.0210874080657959
+[2026/08/12 21:59:16] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:16 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:16 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:17 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:18 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:18] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:18] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.017566204071044922
+[2026/08/12 21:59:18] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:19] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:19] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.05528569221496582
+[2026/08/12 21:59:19] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:19 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:19 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:20 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:21] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+21:59:21 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:21] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.06321072578430176
+[2026/08/12 21:59:21] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:21] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:22] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.07395291328430176
+[2026/08/12 21:59:22] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:22 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:22 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:23 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:24 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:25 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:26 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:27] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:27] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.04622316360473633
+[2026/08/12 21:59:27] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:27] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:27] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.026706933975219727
+[2026/08/12 21:59:27] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:27 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:27 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:28 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:29 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:29] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:30] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.0366818904876709
+[2026/08/12 21:59:30] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:30] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:30] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.036730289459228516
+[2026/08/12 21:59:30] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:30 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:30 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:31 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:32 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:32] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:32] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.02210378646850586
+[2026/08/12 21:59:32] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:33] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:33] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.018420934677124023
+[2026/08/12 21:59:33] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:33 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:33 | INFO    | verify uia-phiCode [type] expected='PHI8023953444' observed='uia read empty | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 c' -> UNKNOWN (attempt 0)
+21:59:33 | DEBUG   | verify uia-phiCode UNKNOWN expected='PHI8023953444' observed='uia read empty | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 c' geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+21:59:33 | INFO    | action type: fill 'PHI Code' = 'PHI8023953444' (verification UNKNOWN after action - accepted as written but NOT verified (composite)) in 17878ms | retries=0
+21:59:33 | WARNING | watchdog: state 'typing' overrun (17.9s > 10s budget, tick 1)
+21:59:33 | WARNING | watchdog: state 'typing' overrun (17.9s > 10s budget, tick 1)
+21:59:33 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:33] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:33] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.03570103645324707
+[2026/08/12 21:59:33] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:34] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:34] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.01705145835876465
+[2026/08/12 21:59:34] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:34 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 21:59:34] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:34] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.020345687866210938
+[2026/08/12 21:59:34] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:34 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:35] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:35] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.017048358917236328
+[2026/08/12 21:59:35] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:35 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 21:59:35] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:35] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.032152414321899414
+[2026/08/12 21:59:35] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:35 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:36] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:36] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.027704238891601562
+[2026/08/12 21:59:36] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:36 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:36 | INFO    | action verify: verify 'PHI Code' (uia read empty | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 chars) in 2933ms | retries=0
+21:59:36 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:37 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:38 | INFO    | action click: open 'Height' dropdown (ok) in 1864ms | retries=0
+[2026/08/12 21:59:38] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:38] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.022103309631347656
+[2026/08/12 21:59:38] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:38 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:39] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:39] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.023120403289794922
+[2026/08/12 21:59:39] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:39 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 21:59:39] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:39] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.023604869842529297
+[2026/08/12 21:59:39] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:40 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:40] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:40] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.0352933406829834
+[2026/08/12 21:59:40] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:40 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 21:59:40] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:40] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.022309541702270508
+[2026/08/12 21:59:40] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:40] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:41] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.034337520599365234
+[2026/08/12 21:59:41] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:41 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:41 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:41 | DEBUG   | uia direct select failed value='5\' 8"' (no matching item/pattern)
+21:59:41 | DEBUG   | select_option uia-height value='5\' 8"' options=0 (typed branch, bbox=BBox(972,969,257x26))
+21:59:42 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:43 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:44 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:45 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:45 | INFO    | [SELECT] field=uia-height option='5\' 8"' option_clicked=YES panel_closed=UNKNOWN
+[2026/08/12 21:59:45] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:45] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.018059730529785156
+[2026/08/12 21:59:45] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:45] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:46] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.07137775421142578
+[2026/08/12 21:59:46] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:46 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:46 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 21:59:46] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:46] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.017101049423217773
+[2026/08/12 21:59:46] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:46] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:47] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.034188032150268555
+[2026/08/12 21:59:47] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:47 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:47 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 21:59:47] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:47] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.030670166015625
+[2026/08/12 21:59:47] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:47] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:47] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.021300315856933594
+[2026/08/12 21:59:47] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:48 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:48 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:48 | INFO    | verify uia-height [select] expected='5\' 8"' observed='uia read empty | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 c' -> UNKNOWN (attempt 0)
+21:59:48 | DEBUG   | verify uia-height UNKNOWN expected='5\' 8"' observed='uia read empty | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 c' geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+21:59:48 | INFO    | action select: select '5\' 8"' in 'Height' (verification UNKNOWN after action - accepted as written but NOT verified (composite)) in 9844ms | retries=0
+[2026/08/12 21:59:48] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:48] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.03270411491394043
+[2026/08/12 21:59:48] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:48] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:49] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.04916667938232422
+[2026/08/12 21:59:49] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:49 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:49 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 21:59:49] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:49] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.059569597244262695
+[2026/08/12 21:59:49] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:49] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:50] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.15134477615356445
+[2026/08/12 21:59:50] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:50 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:50 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 21:59:50] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:50] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.04872775077819824
+[2026/08/12 21:59:50] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:51] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:51] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.033139705657958984
+[2026/08/12 21:59:51] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:51 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:51 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:51 | INFO    | action verify: verify 'Height' (uia read empty | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 chars) in 3176ms | retries=0
+21:59:52 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:53 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:53 | INFO    | action click: open 'Weight' dropdown (ok) in 1943ms | retries=0
+[2026/08/12 21:59:53] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:53] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.06385374069213867
+[2026/08/12 21:59:53] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:54] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:54] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.11304807662963867
+[2026/08/12 21:59:54] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:54 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:54 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 21:59:54] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:54] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.03827261924743652
+[2026/08/12 21:59:54] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:55] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:55] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.054578304290771484
+[2026/08/12 21:59:55] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:55 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:55 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 21:59:55] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:55] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.03212714195251465
+[2026/08/12 21:59:55] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 21:59:56] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 21:59:56] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.11809468269348145
+[2026/08/12 21:59:56] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+21:59:56 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:56 | DEBUG   | clipboard read-back is whole-window - skipping target read
+21:59:56 | DEBUG   | uia direct select failed value='68 Kg' (no matching item/pattern)
+21:59:56 | DEBUG   | select_option uia-weight value='68 Kg' options=0 (typed branch, bbox=BBox(972,998,257x25))
+21:59:57 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:58 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+21:59:59 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:00 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:00 | INFO    | [SELECT] field=uia-weight option='68 Kg' option_clicked=YES panel_closed=UNKNOWN
+[2026/08/12 22:00:00] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:00] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.029705524444580078
+[2026/08/12 22:00:00] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 22:00:01] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:01] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.0759742259979248
+[2026/08/12 22:00:01] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+22:00:01 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:01 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 22:00:01] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:01] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.02516627311706543
+[2026/08/12 22:00:01] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 22:00:02] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:02] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.0738832950592041
+[2026/08/12 22:00:02] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+22:00:02 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:02 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 22:00:02] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:02] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.02715754508972168
+[2026/08/12 22:00:02] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 22:00:03] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:03] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.10115289688110352
+[2026/08/12 22:00:03] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+22:00:03 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:03 | DEBUG   | clipboard read-back is whole-window - skipping target read
+22:00:03 | INFO    | verify uia-weight [select] expected='68 Kg' observed='uia read empty | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 c' -> UNKNOWN (attempt 0)
+22:00:03 | DEBUG   | verify uia-weight UNKNOWN expected='68 Kg' observed='uia read empty | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 c' geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+22:00:03 | INFO    | action select: select '68 Kg' in 'Weight' (verification UNKNOWN after action - accepted as written but NOT verified (composite)) in 10253ms | retries=0
+22:00:03 | WARNING | watchdog: state 'typing' overrun (10.3s > 10s budget, tick 1)
+22:00:03 | WARNING | watchdog: state 'typing' overrun (10.3s > 10s budget, tick 1)
+[2026/08/12 22:00:03] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:03] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.02416396141052246
+[2026/08/12 22:00:03] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 22:00:04] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:04] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.10498976707458496
+[2026/08/12 22:00:04] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+22:00:04 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:04 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 22:00:04] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:04] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.021112442016601562
+[2026/08/12 22:00:04] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 22:00:05] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:05] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.03166508674621582
+[2026/08/12 22:00:05] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+22:00:05 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:05 | DEBUG   | clipboard read-back is whole-window - skipping target read
+[2026/08/12 22:00:05] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:05] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.0487971305847168
+[2026/08/12 22:00:05] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 22:00:06] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:06] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.02162647247314453
+[2026/08/12 22:00:06] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+22:00:06 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:06 | DEBUG   | clipboard read-back is whole-window - skipping target read
+22:00:06 | INFO    | action verify: verify 'Weight' (uia read empty | vision read empty | no value available | clipboard read-back is whole-window (not field-scoped): 2435 chars) in 3024ms | retries=0
+22:00:07 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:08 | DEBUG   | uia descendants(263900) -> 260 nodes
+22:00:08 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+22:00:08 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:08] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:09] ppocr DEBUG: dt_boxes num : 76, elapsed : 0.3633129596710205
+22:00:09 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:10 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:11] ppocr DEBUG: rec_res num  : 76, elapsed : 2.4853649139404297
+[2026/08/12 22:00:12] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+22:00:12 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:12] ppocr DEBUG: dt_boxes num : 46, elapsed : 0.13592100143432617
+22:00:13 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:13] ppocr DEBUG: rec_res num  : 46, elapsed : 1.5620129108428955
+[2026/08/12 22:00:14] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+22:00:14 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:14] ppocr DEBUG: dt_boxes num : 46, elapsed : 0.18693232536315918
+22:00:16 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:16] ppocr DEBUG: rec_res num  : 46, elapsed : 1.4588594436645508
+22:00:16 | INFO    | mapped 16 source fields (coverage=62%)
+22:00:16 | DEBUG   | no value for combobox 'Blood Group' - skipping dropdown action
+22:00:16 | DEBUG   | no value for combobox 'Complexion' - skipping dropdown action
+22:00:16 | DEBUG   | no value for combobox 'Education' - skipping dropdown action
+22:00:16 | DEBUG   | plan created: 43 actions
+22:00:17 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:18 | INFO    | action click: open 'Physical Status' dropdown (ok) in 1918ms | retries=0
+22:00:18 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:18] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:18] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.022623538970947266
+[2026/08/12 22:00:18] ppocr DEBUG: rec_res num  : 1, elapsed : 0.14075875282287598
+22:00:19 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:19 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:00:19 | INFO    | [SELECT] field=uia-physicalStatus option='Normal' option_clicked=YES panel_closed=NO
+22:00:19 | INFO    | verify uia-physicalStatus [select] expected='Normal' observed='Normal' -> MATCH (attempt 0)
+22:00:19 | INFO    | [SELECT] field=uia-physicalStatus option='Normal' value_committed=YES verification=PASS next_field_allowed=YES
+22:00:19 | INFO    | action select: select 'Normal' in 'Physical Status' (UIA direct; selection panel still open) in 1550ms | retries=0
+22:00:19 | INFO    | action verify: verify 'Physical Status' (uia matched ('Normal')) in 195ms | retries=0
+22:00:20 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:21 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:21 | INFO    | action click: open 'Body Type' dropdown (ok) in 1832ms | retries=0
+[2026/08/12 22:00:21] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:21] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.02964329719543457
+[2026/08/12 22:00:22] ppocr DEBUG: rec_res num  : 2, elapsed : 0.18631935119628906
+22:00:22 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:23 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:00:23 | INFO    | [SELECT] field=uia-bodyType option='Average' option_clicked=YES panel_closed=NO
+22:00:23 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:23 | INFO    | verify uia-bodyType [select] expected='Average' observed='Average' -> MATCH (attempt 0)
+22:00:23 | INFO    | [SELECT] field=uia-bodyType option='Average' value_committed=YES verification=PASS next_field_allowed=YES
+22:00:23 | INFO    | action select: select 'Average' in 'Body Type' (UIA direct; selection panel still open) in 1787ms | retries=0
+22:00:23 | INFO    | action verify: verify 'Body Type' (uia matched ('Average')) in 217ms | retries=0
+22:00:24 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:25 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:25 | INFO    | action click: open 'Father Status' dropdown (ok) in 1833ms | retries=0
+[2026/08/12 22:00:25] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:25] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.04028964042663574
+[2026/08/12 22:00:25] ppocr DEBUG: rec_res num  : 1, elapsed : 0.047678232192993164
+22:00:26 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:26 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:00:26 | INFO    | [SELECT] field=uia-fatherStatus option='Passed Away' option_clicked=YES panel_closed=NO
+22:00:26 | INFO    | verify uia-fatherStatus [select] expected='Passed Away' observed='Passed Away' -> MATCH (attempt 0)
+22:00:26 | INFO    | [SELECT] field=uia-fatherStatus option='Passed Away' value_committed=YES verification=PASS next_field_allowed=YES
+22:00:26 | INFO    | action select: select 'Passed Away' in 'Father Status' (UIA direct; selection panel still open) in 1476ms | retries=0
+22:00:27 | INFO    | action verify: verify 'Father Status' (uia matched ('Passed Away')) in 209ms | retries=0
+22:00:27 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:28 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:29 | INFO    | action click: focus 'Father Name' (ok) in 1860ms | retries=0
+22:00:29 | INFO    | verify uia-fatherName [clear] expected=None observed=None -> NOT_APPLICABLE (attempt 0)
+22:00:29 | DEBUG   | verify uia-fatherName NOT_APPLICABLE expected=None observed=None geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+22:00:29 | INFO    | action clear: clear existing value (ok) in 182ms | retries=0
+22:00:29 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:29] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:29] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.03719162940979004
+[2026/08/12 22:00:29] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 22:00:29] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:29] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.02967977523803711
+[2026/08/12 22:00:29] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+22:00:30 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:30 | INFO    | verify uia-fatherName [type] expected='N VENKATES WARLU' observed='N VENKATES WARLU' -> MATCH (attempt 0)
+22:00:30 | INFO    | action type: fill 'Father Name' = 'N VENKATES WARLU' (ok) in 1409ms | retries=0
+22:00:30 | INFO    | action verify: verify 'Father Name' (uia matched ('N VENKATES WARLU')) in 183ms | retries=0
+22:00:31 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:32 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:32 | INFO    | action click: open 'Mother Status' dropdown (ok) in 1910ms | retries=0
+[2026/08/12 22:00:32] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:33] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.06435537338256836
+[2026/08/12 22:00:33] ppocr DEBUG: rec_res num  : 2, elapsed : 0.07367396354675293
+22:00:33 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:34 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:00:34 | INFO    | [SELECT] field=uia-motherStatus option='Alive' option_clicked=YES panel_closed=NO
+22:00:34 | INFO    | verify uia-motherStatus [select] expected='Alive' observed='Alive' -> MATCH (attempt 0)
+22:00:34 | INFO    | [SELECT] field=uia-motherStatus option='Alive' value_committed=YES verification=PASS next_field_allowed=YES
+22:00:34 | INFO    | action select: select 'Alive' in 'Mother Status' (UIA direct; selection panel still open) in 1566ms | retries=0
+22:00:34 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:34 | INFO    | action verify: verify 'Mother Status' (uia matched ('Alive')) in 212ms | retries=0
+22:00:35 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:36 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:36 | INFO    | action click: focus 'Mother Name' (ok) in 2068ms | retries=0
+22:00:36 | INFO    | verify uia-motherName [clear] expected=None observed=None -> NOT_APPLICABLE (attempt 0)
+22:00:36 | DEBUG   | verify uia-motherName NOT_APPLICABLE expected=None observed=None geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+22:00:36 | INFO    | action clear: clear existing value (ok) in 187ms | retries=0
+[2026/08/12 22:00:36] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:37] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.04529213905334473
+[2026/08/12 22:00:37] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 22:00:37] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:37] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.0443425178527832
+[2026/08/12 22:00:37] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+22:00:37 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:38 | INFO    | verify uia-motherName [type] expected='N ANJAMMA' observed='N ANJAMMA' -> MATCH (attempt 0)
+22:00:38 | INFO    | action type: fill 'Mother Name' = 'N ANJAMMA' (ok) in 1430ms | retries=0
+22:00:38 | INFO    | action verify: verify 'Mother Name' (uia matched ('N ANJAMMA')) in 204ms | retries=0
+22:00:38 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:39 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:40 | INFO    | action click: open 'Sister' dropdown (ok) in 1882ms | retries=0
+[2026/08/12 22:00:40] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:40] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.023100852966308594
+[2026/08/12 22:00:40] ppocr DEBUG: rec_res num  : 1, elapsed : 0.044766902923583984
+22:00:40 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:41 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:00:41 | INFO    | [SELECT] field=uia-sister option='2 Sisters' option_clicked=YES panel_closed=NO
+22:00:41 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:41 | INFO    | verify uia-sister [select] expected='2 Sisters' observed='2 Sisters' -> MATCH (attempt 0)
+22:00:41 | INFO    | [SELECT] field=uia-sister option='2 Sisters' value_committed=YES verification=PASS next_field_allowed=YES
+22:00:41 | INFO    | action select: select '2 Sisters' in 'Sister' (UIA direct; selection panel still open) in 1460ms | retries=0
+22:00:41 | INFO    | action verify: verify 'Sister' (uia matched ('2 Sisters')) in 187ms | retries=0
+22:00:42 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:43 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:43 | INFO    | action click: open 'Brother' dropdown (ok) in 1755ms | retries=0
+[2026/08/12 22:00:43] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:43] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.01911306381225586
+[2026/08/12 22:00:43] ppocr DEBUG: rec_res num  : 1, elapsed : 0.04277324676513672
+22:00:44 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:44 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:00:44 | INFO    | [SELECT] field=uia-brother option='No Brother' option_clicked=YES panel_closed=NO
+22:00:45 | INFO    | verify uia-brother [select] expected='No Brother' observed='No Brother' -> MATCH (attempt 0)
+22:00:45 | INFO    | [SELECT] field=uia-brother option='No Brother' value_committed=YES verification=PASS next_field_allowed=YES
+22:00:45 | INFO    | action select: select 'No Brother' in 'Brother' (UIA direct; selection panel still open) in 1447ms | retries=0
+22:00:45 | INFO    | action verify: verify 'Brother' (uia matched ('No Brother')) in 212ms | retries=0
+22:00:45 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:46 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:47 | INFO    | action click: open 'Children Boy' dropdown (ok) in 1821ms | retries=0
+[2026/08/12 22:00:47] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:47] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.021081209182739258
+[2026/08/12 22:00:47] ppocr DEBUG: rec_res num  : 2, elapsed : 0.058965444564819336
+22:00:47 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:48 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:00:48 | INFO    | [SELECT] field=uia-childrenBoy option='Not Applicable' option_clicked=YES panel_closed=NO
+22:00:48 | INFO    | verify uia-childrenBoy [select] expected='Not Applicable' observed='Not Applicable' -> MATCH (attempt 0)
+22:00:48 | INFO    | [SELECT] field=uia-childrenBoy option='Not Applicable' value_committed=YES verification=PASS next_field_allowed=YES
+22:00:48 | INFO    | action select: select 'Not Applicable' in 'Children Boy' (UIA direct; selection panel still open) in 1419ms | retries=0
+22:00:48 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:48 | INFO    | action verify: verify 'Children Boy' (uia matched ('Not Applicable')) in 206ms | retries=0
+22:00:49 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:50 | INFO    | action click: open 'Children Girl' dropdown (ok) in 1810ms | retries=0
+22:00:50 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:50] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:50] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.022629499435424805
+[2026/08/12 22:00:50] ppocr DEBUG: rec_res num  : 2, elapsed : 0.055975914001464844
+22:00:51 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:51 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:00:51 | INFO    | [SELECT] field=uia-childrenGirl option='Not Applicable' option_clicked=YES panel_closed=NO
+22:00:52 | INFO    | verify uia-childrenGirl [select] expected='Not Applicable' observed='Not Applicable' -> MATCH (attempt 0)
+22:00:52 | INFO    | [SELECT] field=uia-childrenGirl option='Not Applicable' value_committed=YES verification=PASS next_field_allowed=YES
+22:00:52 | INFO    | action select: select 'Not Applicable' in 'Children Girl' (UIA direct; selection panel still open) in 1585ms | retries=0
+22:00:52 | INFO    | action verify: verify 'Children Girl' (uia matched ('Not Applicable')) in 248ms | retries=0
+22:00:52 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:53 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:54 | INFO    | action click: focus 'ECI Code' (ok) in 1965ms | retries=0
+22:00:54 | INFO    | verify uia-eciCode [clear] expected=None observed=None -> NOT_APPLICABLE (attempt 0)
+22:00:54 | DEBUG   | verify uia-eciCode NOT_APPLICABLE expected=None observed=None geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+22:00:54 | INFO    | action clear: clear existing value (ok) in 210ms | retries=0
+22:00:54 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:54] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:54] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.038211822509765625
+[2026/08/12 22:00:54] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+[2026/08/12 22:00:55] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:55] ppocr DEBUG: dt_boxes num : 0, elapsed : 0.08474063873291016
+[2026/08/12 22:00:55] ppocr DEBUG: rec_res num  : 0, elapsed : 0.0
+22:00:55 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:56 | INFO    | verify uia-eciCode [type] expected='ECI4969725302' observed='ECI4969725302' -> MATCH (attempt 0)
+22:00:56 | INFO    | action type: fill 'ECI Code' = 'ECI4969725302' (ok) in 1432ms | retries=0
+22:00:56 | INFO    | action verify: verify 'ECI Code' (uia matched ('ECI4969725302')) in 203ms | retries=0
+22:00:56 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:57 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:00:58 | INFO    | action click: open 'Emp Status' dropdown (ok) in 1933ms | retries=0
+[2026/08/12 22:00:58] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:58] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.0759119987487793
+[2026/08/12 22:00:58] ppocr DEBUG: rec_res num  : 1, elapsed : 0.11264371871948242
+22:00:58 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:00:58] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:00:59] ppocr DEBUG: dt_boxes num : 1, elapsed : 0.019075393676757812
+[2026/08/12 22:00:59] ppocr DEBUG: rec_res num  : 1, elapsed : 0.07527041435241699
+22:00:59 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:00 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:01:00 | INFO    | [SELECT] field=uia-empStatus option='Private Company' option_clicked=YES panel_closed=NO
+22:01:00 | INFO    | verify uia-empStatus [select] expected='Private Company' observed='Private Company -- Select --' -> MATCH (attempt 0)
+22:01:00 | INFO    | [SELECT] field=uia-empStatus option='Private Company' value_committed=YES verification=PASS next_field_allowed=YES
+22:01:00 | INFO    | action select: select 'Private Company' in 'Emp Status' (UIA direct; selection panel still open) in 2067ms | retries=0
+22:01:00 | INFO    | action verify: verify 'Emp Status' (uia contains expected ('Private Company -- Select --')) in 175ms | retries=0
+22:01:00 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:01 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:02 | INFO    | action click: open 'Annual Income' dropdown (ok) in 1790ms | retries=0
+[2026/08/12 22:01:02] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:01:02] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.020107269287109375
+[2026/08/12 22:01:02] ppocr DEBUG: rec_res num  : 2, elapsed : 0.18439364433288574
+22:01:02 | DEBUG   | clipboard read-back is whole-window - skipping target read
+22:01:03 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:03 | INFO    | [SELECT] field=uia-annualIncome option='4 Lakh To 7 Lakh Annually' option_clicked=YES panel_closed=UNKNOWN
+[2026/08/12 22:01:03] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:01:03] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.0377962589263916
+[2026/08/12 22:01:04] ppocr DEBUG: rec_res num  : 2, elapsed : 0.17786359786987305
+22:01:04 | DEBUG   | clipboard read-back is whole-window - skipping target read
+22:01:04 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:04 | INFO    | verify uia-annualIncome [select] expected='4 Lakh To 7 Lakh Annually' observed='Record 165 of 165' -> MISMATCH (attempt 0)
+22:01:04 | DEBUG   | verify uia-annualIncome MISMATCH expected='4 Lakh To 7 Lakh Annually' observed='Record 165 of 165' geometry={'client_rect': [0, 29, 1920, 1020], 'client_size': [1920, 991]}
+22:01:04 | INFO    | recovery: retry action on field 'uia-annualIncome' (failure 1, verification MISMATCH)
+22:01:05 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:06 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:07 | DEBUG   | uia descendants(263900) -> 260 nodes
+22:01:07 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+22:01:07 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:08] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+22:01:08 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:08] ppocr DEBUG: dt_boxes num : 67, elapsed : 0.32703423500061035
+22:01:09 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:10 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:11] ppocr DEBUG: rec_res num  : 67, elapsed : 2.771430730819702
+[2026/08/12 22:01:11] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+22:01:11 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:12] ppocr DEBUG: dt_boxes num : 41, elapsed : 0.37507033348083496
+22:01:13 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:13] ppocr DEBUG: rec_res num  : 41, elapsed : 1.6428813934326172
+22:01:14 | DEBUG   | UIA dropdown collapse failed: (-2146233079, None, (None, None, None, 0, None))
+22:01:14 | INFO    | [SELECT] field=uia-annualIncome option='4 Lakh To 7 Lakh Annually' option_clicked=YES panel_closed=NO
+22:01:14 | INFO    | verify uia-annualIncome [select] expected='4 Lakh To 7 Lakh Annually' observed='4 Lakh To 7 Lakh Annually' -> MATCH (attempt 1)
+22:01:14 | INFO    | [SELECT] field=uia-annualIncome option='4 Lakh To 7 Lakh Annually' value_committed=YES verification=PASS next_field_allowed=YES
+22:01:14 | INFO    | action select: select '4 Lakh To 7 Lakh Annually' in 'Annual Income' (UIA direct; selection panel still open) in 12317ms | retries=0
+22:01:14 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:14] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:01:14] ppocr DEBUG: dt_boxes num : 2, elapsed : 0.14655423164367676
+[2026/08/12 22:01:15] ppocr DEBUG: rec_res num  : 2, elapsed : 0.12754011154174805
+22:01:15 | DEBUG   | clipboard read-back is whole-window - skipping target read
+22:01:15 | INFO    | action verify FAILED: verify 'Annual Income' (uia read empty | vision mismatch: got 'Record 165 of 165', expected '4 Lakh To 7 Lakh Annually' | no value available | clipboard read-back is whole-window (not field-scoped): 2475 chars) in 768ms | retries=0
+22:01:15 | WARNING | action failed: verify (verify 'Annual Income'): uia read empty | vision mismatch: got 'Record 165 of 165', expected '4 Lakh To 7 Lakh Annually' | no value available | clipboard read-back is whole-window (not field-scoped): 2475 chars
+22:01:15 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:16 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:16 | DEBUG   | uia descendants(263900) -> 260 nodes
+22:01:16 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+22:01:17 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:17] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:01:17] ppocr DEBUG: dt_boxes num : 65, elapsed : 0.16942238807678223
+22:01:19 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:20 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:20] ppocr DEBUG: rec_res num  : 65, elapsed : 2.6385083198547363
+[2026/08/12 22:01:21] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:01:21] ppocr DEBUG: dt_boxes num : 42, elapsed : 0.1521608829498291
+22:01:21 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:23 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:23] ppocr DEBUG: rec_res num  : 42, elapsed : 1.8689696788787842
+[2026/08/12 22:01:23] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+[2026/08/12 22:01:23] ppocr DEBUG: dt_boxes num : 42, elapsed : 0.1128854751586914
+22:01:24 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:25 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+[2026/08/12 22:01:25] ppocr DEBUG: rec_res num  : 42, elapsed : 1.8368444442749023
+22:01:25 | INFO    | mapped 3 source fields (coverage=23%)
+22:01:25 | DEBUG   | no value for combobox 'Blood Group' - skipping dropdown action
+22:01:25 | DEBUG   | no value for combobox 'Complexion' - skipping dropdown action
+22:01:25 | DEBUG   | no value for combobox 'Education' - skipping dropdown action
+22:01:25 | DEBUG   | plan created: 1 actions
+22:01:26 | DEBUG   | watchdog tick: fg=263900 target=263900 has_focus=True state=2 lost=0
+22:01:27 | DEBUG   | watchdog tick: fg=7342832 target=263900 has_focus=False state=2 lost=0
+22:01:27 | DEBUG   | watchdog tick: fg=264044 target=263900 has_focus=False state=2 lost=1
+22:01:28 | DEBUG   | scroll containers(263900) -> 3 found
+22:01:28 | WARNING | sandbox PAUSED: Focus lost. Waiting for MPF.
+22:01:28 | WARNING | sandbox PAUSED: Focus lost. Waiting for MPF.
+22:01:28 | INFO    | screenshot[before-scroll] debug\mpf\screenshots\0000-record-before-scroll.png
+22:01:29 | DEBUG   | watchdog tick: fg=66048 target=263900 has_focus=False state=2 lost=3
+22:01:29 | INFO    | scrolled left panel via 'pattern' (changed=True, percent=38.21138211382114)
+22:01:30 | DEBUG   | watchdog tick: fg=7342832 target=263900 has_focus=False state=2 lost=5
+22:01:31 | DEBUG   | watchdog tick: fg=330406 target=263900 has_focus=False state=2 lost=7
+Exception ignored in: <function _compointer_base.__del__ at 0x000001BE37B1C8B0>
+Traceback (most recent call last):
+  File "C:\Users\Bindudhara D\AppData\Local\Programs\Python\Python310\lib\site-packages\comtypes\_post_coinit\unknwn.py", line 276, in __del__
+    def __del__(self, _debug=logger.debug) -> None:
+KeyboardInterrupt:
+22:01:32 | DEBUG   | watchdog tick: fg=330406 target=263900 has_focus=False state=2 lost=9
+22:01:32 | DEBUG   | uia descendants(263900) -> 260 nodes
+22:01:32 | INFO    | uia map built: 78 left labels, 40 right fields, 0 scroll containers, upload=True
+22:01:32 | DEBUG   | mss grab failed (1): re-initialising grabber: gdi32.GetDIBits() failed.
+22:01:33 | DEBUG   | watchdog tick: fg=330406 target=263900 has_focus=False state=2 lost=11
+[2026/08/12 22:01:33] ppocr WARNING: Since the angle classifier is not initialized, it will not be used during the forward process
+22:01:33 | INFO    | BATCH COMPLETE: 0 record(s) processed (0 OK / 0 FAILED) in 247.0s - finished
+PS C:\Programs\DataEntry>
